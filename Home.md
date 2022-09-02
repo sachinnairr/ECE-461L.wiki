@@ -1,3 +1,3 @@
 Welcome to our ECE-461L project!
 
-Our team is Purva Kantawala, Thibault Tonnel, (your name)
+Our team is Purva Kantawala, Thibault Tonnel, Alan Nguyen(your name)
