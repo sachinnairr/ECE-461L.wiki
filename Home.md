@@ -15,45 +15,51 @@ We will be coding in Python, through pyCharm, for the backend and JavaScript, us
 User Management:
 
 Create user
-1. User sets username
-2. User sets password
-3. User assigned userID
+* User sets username
+* User sets password
+* User assigned userID
 
 Sign-in 
-1. Username
-2. UserID
-3. Password
+* Username
+* UserID
+* Password
 
 Create New Projects Area 
-    Project Name
-    Description 
-    ProjectID
+* Project Name
+* Description 
+* ProjectID
+
 Log-in
-    Join existing projects
-    User authorization
+* Join existing projects
+* User authorization
+
 Database 
-    Save user information
-    Save project information
+* Save user information
+* Save project information
+
 API 
-    Access features stored in database
+* Access features stored in database
+
 Providers
-    Use fetch API to access data
-    GET requests to get data
-    POST requests to add data
+* Use fetch API to access data
+* GET requests to get data
+* POST requests to add data
+
 Security Features 
-    Encrypt userid
-    Encrypt password
-    JWT token authentication
+* Encrypt userid
+* Encrypt password
+* JWT token authentication
 
 Resource management:
-    Display area which shows the capacity of HW sets
-    Display area which shows the availability of HW sets
-    Database where the HW information can be stored and can be retrieved from
-    Display area which shows how many units of HW sets the user wants to checkout
+* Display area which shows the capacity of HW sets
+* Display area which shows the availability of HW sets
+* Database where the HW information can be stored and can be retrieved from
+* Display area which shows how many units of HW sets the user wants to checkout
 
 ******************************************
 
 Further details about each item are included on our Trello board as user stories.
 
+[Sketch.pptx](https://github.com/sachinnairr/ECE-461L/files/9537998/Sketch.pptx)
 
 
