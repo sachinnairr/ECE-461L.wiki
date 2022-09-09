@@ -13,14 +13,17 @@ We will be coding in Python, through pyCharm, for the backend and JavaScript, us
 **** Loose description of work items: ****
 
 User Management:
-    Create user
-        User sets username
-        User sets password
-        User assigned userID
-    Sign-in 
-        Username
-        UserID
-        Password
+
+Create user
+1. User sets username
+2. User sets password
+3. User assigned userID
+
+Sign-in 
+1. Username
+2. UserID
+3. Password
+
 Create New Projects Area 
     Project Name
     Description 
