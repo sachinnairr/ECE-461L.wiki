@@ -60,6 +60,8 @@ Resource management:
 
 Further details about each item are included on our Trello board as user stories.
 
+A high-level sketch of our application is attached:
+
 [Sketch.pptx](https://github.com/sachinnairr/ECE-461L/files/9537998/Sketch.pptx)
 
 
