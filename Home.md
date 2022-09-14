@@ -56,6 +56,11 @@ Resource management:
 * Database where the HW information can be stored and can be retrieved from
 * Display area which shows how many units of HW sets the user wants to checkout
 
+Research:
+* Learn about MongoDB
+* Learn how to use Heroku
+* Learn about encryption
+
 ******************************************
 
 Further details about each item are included on our Trello board as user stories. This is attached below. Each story has a detailed description which is not visible in the screenshot but can be viewed by board users.
