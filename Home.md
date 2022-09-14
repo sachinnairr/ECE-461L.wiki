@@ -58,7 +58,7 @@ Resource management:
 
 ******************************************
 
-Further details about each item are included on our Trello board as user stories. This is attached below.
+Further details about each item are included on our Trello board as user stories. This is attached below. Each story has a detailed description which is not visible in the screenshot but can be viewed by board users.
 
 A high-level sketch of our application is also attached:
 
