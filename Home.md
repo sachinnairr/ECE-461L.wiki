@@ -58,10 +58,11 @@ Resource management:
 
 ******************************************
 
-Further details about each item are included on our Trello board as user stories.
+Further details about each item are included on our Trello board as user stories. This is attached below.
 
-A high-level sketch of our application is attached:
+A high-level sketch of our application is also attached:
 
 [Sketch.pptx](https://github.com/sachinnairr/ECE-461L/files/9537998/Sketch.pptx)
 
 
+[Trello_Board.pdf](https://github.com/sachinnairr/ECE-461L/files/9569430/screencapture-trello-b-ObeApQQi-to-do-2022-09-14-14_42_24.pdf)
