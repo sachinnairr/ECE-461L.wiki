@@ -81,6 +81,6 @@ A high-level sketch of our application is also attached:
 
 ****Story Board Screenshot****
 
-Our we use our story board to log features that need to be developed, and on each ticket we have specific details and relevant details needed to complete a task.
+We use our story board to log features that need to be developed, and on each ticket we have specific details and relevant details needed to complete a task.
 
 [Trello_Board.pdf](https://github.com/sachinnairr/ECE-461L/files/9569430/screencapture-trello-b-ObeApQQi-to-do-2022-09-14-14_42_24.pdf)
