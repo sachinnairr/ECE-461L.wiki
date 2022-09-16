@@ -84,3 +84,9 @@ A high-level sketch of our application is also attached:
 We use our story board to log features that need to be developed, and on each ticket we have specific details and relevant details needed to complete a task.
 
 [Trello_Board.pdf](https://github.com/sachinnairr/ECE-461L/files/9569430/screencapture-trello-b-ObeApQQi-to-do-2022-09-14-14_42_24.pdf)
+
+Example Ticket:
+
+<img width="859" alt="image" src="https://user-images.githubusercontent.com/78386249/190699542-db8c0160-81d8-4661-bbeb-1ecfa8201cde.png">
+
+
