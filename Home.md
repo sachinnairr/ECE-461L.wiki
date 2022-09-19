@@ -4,7 +4,7 @@ Our team, "Anything is Fine", is Purva Kantawala (pkk398), Thibault Tonnel (tt26
 
 ****Sprint Velocity****
 
-Our sprint velocity is weekly, with 3 tasks to be completed each week. We will meet for at least 2 one-hour blocks each week: Monday 1:30-2:30 PM and Friday right after lab for an hour.
+Our sprint velocity is weekly, with 5 tasks to be completed each week. We will meet for at least 2 one-hour blocks each week: Monday 1:30-2:30 PM and Friday right after lab for an hour.
 
 ****Project Plan****
 
